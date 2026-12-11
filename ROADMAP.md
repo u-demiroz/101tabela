@@ -15,9 +15,9 @@ Ana ROADMAP uygulama reposunda: `u-demiroz/okey_tabela` → `ROADMAP.md` (ürün
 
 ## Ayağa kaldırma (P0)
 - [x] Analiz (10 Ara)
-- [ ] P0-1 Statik `privacy/index.html`: uygulamanın gerçek veri kullanımını anlatan TR + EN gizlilik politikası (S1, S2). Hesap silme yolu ve iletişim adresi dahil.
-- [ ] P0-2 Ana sayfadaki "2-8 oyuncu" düzeltmesi (S3); destek bölümü/`support/index.html` (S6)
-- [ ] P0-3 Yayın yolunu netleştir: statik HTML'i tek kaynak yap, kullanılmayan Next kaynağını `legacy/`'ye taşı veya Next `output: export` + Pages Actions ile derle (karar gerektirmez; daha az parçalı olan seçilir) (S4)
+- [x] P0-1 Statik `privacy/index.html`: uygulamanın gerçek veri kullanımını anlatan TR + EN gizlilik politikası (S1, S2). Hesap silme yolu ve iletişim adresi dahil. (11 Ara)
+- [x] P0-2 Ana sayfadaki "2-8 oyuncu" düzeltmesi (S3); destek bölümü/`support/index.html` (S6) (11 Ara)
+- [x] P0-3 Yayın yolunu netleştir: statik HTML'i tek kaynak yap, kullanılmayan Next kaynağını `legacy/`'ye taşı veya Next `output: export` + Pages Actions ile derle (karar gerektirmez; daha az parçalı olan seçilir) (S4). Seçilen: statik HTML tek kaynak, Next kaynağı `legacy/`'de; CI `tools/check-site.mjs` ile sayfaları ve dahili bağlantıları denetler (11 Ara)
 
 ## P1
 - [ ] P1-1 SEO paketi: başlık/açıklama, `og:` görseli, favicon, `sitemap.xml`, `robots.txt`, SoftwareApplication JSON-LD (S5)
@@ -26,3 +26,4 @@ Ana ROADMAP uygulama reposunda: `u-demiroz/okey_tabela` → `ROADMAP.md` (ürün
 
 ## Değişiklik günlüğü
 - 2026-12-10: Analiz turu. ROADMAP.md ve CLAUDE.md eklendi. Kod değişikliği yok.
+- 2026-12-11: `privacy/index.html` (TR + EN, uygulamanın gerçek veri kullanımı: yerel tabela, Firebase Auth/Firestore, AdMob, Firebase Analytics, Meta App Events, ATT, hesap silme, KVKK/GDPR hakları), `support/index.html` (SSS + iletişim, App Store "Support URL" için), ortak `assets/site.css`. Ana sayfada "2-8 oyuncu" → "Eşli veya tekli, 3-4 oyuncu", destek bağlantısı, canonical. Kullanılmayan Next.js kaynağı `legacy/`'ye taşındı. CI: statik sayfa ve bağlantı kontrolü. Not: gizlilik metni, uygulamada e-postanın Firestore'dan çıkarılmasını varsayar (uygulama reposu P0-10); merge sırası TEST.md'de.
