@@ -1,0 +1,29 @@
+# ROADMAP — 101tabela.app (site)
+
+Ana ROADMAP uygulama reposunda: `u-demiroz/okey_tabela` → `ROADMAP.md` (ürün tanımı, teslim paketi, öneriler, karar bekleyen sorular). Bu dosya sadece sitenin maddelerini tutar.
+
+## Mevcut durum (analiz, 10 Ara 2026)
+- Yayın: GitHub Pages (`CNAME` = 101tabela.app, `.nojekyll`). Yayınlanan dosya kökteki statik `index.html`; Next.js kaynağı (`app/`) derlenmiyor ve yayınlanmıyor.
+- `app-ads.txt` kökte (AdMob doğrulaması, yayıncı `pub-7981275600812373`).
+- Sorunlar:
+  - S1 `/privacy` bağlantısı: statik yayında `privacy.html` veya `privacy/index.html` yok → büyük ihtimalle 404 (canlı kontrol bu turda yapılamadı). App Store gizlilik URL'si bu sayfaysa mağaza riski.
+  - S2 Gizlilik metni yanlış: "kişisel veri toplanmaz, tamamen çevrimdışı, veriler cihazda" diyor; uygulama Firebase Auth (e-posta), Firestore (profil, oyun geçmişi), Firebase Analytics, Facebook App Events, AdMob ve ATT kullanıyor.
+  - S3 Ana sayfa "2-8 oyuncu" diyor; uygulama en fazla 4 oyuncu (p1-p4) destekliyor.
+  - S4 İki Next yapılandırması (`next.config.mjs` + `next.config.ts`); Next 14.2 `.ts` yapılandırmayı desteklemiyor. Next kaynağı kullanılmıyorsa sadeleştirilmeli.
+  - S5 SEO: tek sayfa, `og:` etiketleri, favicon, sitemap, yapılandırılmış veri yok. "101 okey puan hesaplama", "101 tabela", "okey puan tablosu" aramaları için içerik yok.
+  - S6 Destek/iletişim sayfası yok (App Store "Support URL" için gerekli).
+
+## Ayağa kaldırma (P0)
+- [x] Analiz (10 Ara)
+- [x] P0-1 Statik `privacy/index.html`: uygulamanın gerçek veri kullanımını anlatan TR + EN gizlilik politikası (S1, S2). Hesap silme yolu ve iletişim adresi dahil. (11 Ara)
+- [x] P0-2 Ana sayfadaki "2-8 oyuncu" düzeltmesi (S3); destek bölümü/`support/index.html` (S6) (11 Ara)
+- [x] P0-3 Yayın yolunu netleştir: statik HTML'i tek kaynak yap, kullanılmayan Next kaynağını `legacy/`'ye taşı veya Next `output: export` + Pages Actions ile derle (karar gerektirmez; daha az parçalı olan seçilir) (S4). Seçilen: statik HTML tek kaynak, Next kaynağı `legacy/`'de; CI `tools/check-site.mjs` ile sayfaları ve dahili bağlantıları denetler (11 Ara)
+
+## P1
+- [ ] P1-1 SEO paketi: başlık/açıklama, `og:` görseli, favicon, `sitemap.xml`, `robots.txt`, SoftwareApplication JSON-LD (S5)
+- [ ] P1-2 "101 Okey kuralları ve puan hesaplama" rehber sayfası (özgün metin) — arama trafiğini uygulamaya yönlendirmek için
+- [ ] P1-3 Android yayınlanırsa Google Play rozeti
+
+## Değişiklik günlüğü
+- 2026-12-10: Analiz turu. ROADMAP.md ve CLAUDE.md eklendi. Kod değişikliği yok.
+- 2026-12-11: `privacy/index.html` (TR + EN, uygulamanın gerçek veri kullanımı: yerel tabela, Firebase Auth/Firestore, AdMob, Firebase Analytics, Meta App Events, ATT, hesap silme, KVKK/GDPR hakları), `support/index.html` (SSS + iletişim, App Store "Support URL" için), ortak `assets/site.css`. Ana sayfada "2-8 oyuncu" → "Eşli veya tekli, 3-4 oyuncu", destek bağlantısı, canonical. Kullanılmayan Next.js kaynağı `legacy/`'ye taşındı. CI: statik sayfa ve bağlantı kontrolü. Not: gizlilik metni, uygulamada e-postanın Firestore'dan çıkarılmasını varsayar (uygulama reposu P0-10); merge sırası TEST.md'de.
