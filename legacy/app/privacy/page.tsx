@@ -17,7 +17,7 @@ export default function Privacy() {
           { title: "2. Üçüncü Taraf Hizmetler", text: "Uygulama, Google AdMob aracılığıyla reklam göstermektedir. AdMob, reklam kişiselleştirme amacıyla cihaz bilgileri toplayabilir. Daha fazla bilgi için Google'ın gizlilik politikasını inceleyebilirsiniz." },
           { title: "3. Çocukların Gizliliği", text: "Bu uygulama 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamamaktadır." },
           { title: "4. Veri Güvenliği", text: "Hiçbir veri sunucularımıza iletilmemektedir. Tüm veriler yalnızca yerel cihazınızda saklanır." },
-          { title: "5. İletişim", text: "Gizlilik politikamız hakkında sorularınız için: ugur@ugurdemiroz.com adresine ulaşabilirsiniz." },
+          { title: "5. İletişim", text: "Gizlilik politikamız hakkında sorularınız için: hello@tulpara.com adresine ulaşabilirsiniz." },
         ].map((s) => (
           <div key={s.title} style={{ marginBottom: 32 }}>
             <h2 style={{ fontSize: 18, fontWeight: 700, color: "#f59e0b", marginBottom: 10 }}>{s.title}</h2>
