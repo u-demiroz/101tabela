@@ -4,7 +4,7 @@ import { readFileSync, existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
 const root = process.cwd();
-const pages = ['index.html', 'privacy/index.html', 'support/index.html'];
+const pages = ['index.html', 'privacy/index.html', 'support/index.html', 'indir/index.html'];
 const required = [...pages, 'CNAME', 'app-ads.txt', '.nojekyll', 'assets/site.css'];
 const errors = [];
 
