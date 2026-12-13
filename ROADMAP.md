@@ -22,8 +22,11 @@ Ana ROADMAP uygulama reposunda: `u-demiroz/okey_tabela` → `ROADMAP.md` (ürün
 ## P1
 - [ ] P1-1 SEO paketi: başlık/açıklama, `og:` görseli, favicon, `sitemap.xml`, `robots.txt`, SoftwareApplication JSON-LD (S5)
 - [ ] P1-2 "101 Okey kuralları ve puan hesaplama" rehber sayfası (özgün metin) — arama trafiğini uygulamaya yönlendirmek için
-- [ ] P1-3 Android yayınlanırsa Google Play rozeti
+- [ ] P1-3 Android yayınlanırsa Google Play rozeti (`indir/index.html`'de `PLAY` değişkenini doldurmak yeterli)
+- [x] P1-4 `indir/` sayfası (14 Ara, uygulama ROADMAP'i öneri 7): uygulamadaki "Sonucu Paylaş" metninin hedefi. iPhone'u App Store'a yönlendirir (`ct=paylasim` kampanyası; `?k=<kampanya>` ile değiştirilebilir), Android için Play çıkınca aynı sayfa. App Analytics'te kampanyanın görünmesi için Uğur'un sağlayıcı kodu (`pt`, App Store Connect → App Analytics → Campaign Generator; gizli değil) sayfadaki `PT` değişkenine yazılmalı.
+- [x] P1-5 Gizlilik politikası: AppMetrica (Yandex), çökme kayıtları, reklam geliri, profil sayfasındaki istatistik kapatma anahtarı (14 Ara)
 
 ## Değişiklik günlüğü
 - 2026-12-10: Analiz turu. ROADMAP.md ve CLAUDE.md eklendi. Kod değişikliği yok.
 - 2026-12-11: `privacy/index.html` (TR + EN, uygulamanın gerçek veri kullanımı: yerel tabela, Firebase Auth/Firestore, AdMob, Firebase Analytics, Meta App Events, ATT, hesap silme, KVKK/GDPR hakları), `support/index.html` (SSS + iletişim, App Store "Support URL" için), ortak `assets/site.css`. Ana sayfada "2-8 oyuncu" → "Eşli veya tekli, 3-4 oyuncu", destek bağlantısı, canonical. Kullanılmayan Next.js kaynağı `legacy/`'ye taşındı. CI: statik sayfa ve bağlantı kontrolü. Not: gizlilik metni, uygulamada e-postanın Firestore'dan çıkarılmasını varsayar (uygulama reposu P0-10); merge sırası TEST.md'de.
+- 2026-12-14: Gizlilik politikasına AppMetrica (Yandex) eklendi (uygulamada 13 Ara'da devreye girdi): toplanan olaylar, çökme kayıtları, reklam geliri, gönderilmeyenler (puan, isim, e-posta, masa kodu), kapatma anahtarı. Yeni `indir/` sayfası: paylaşılan sonuçlardan gelenleri kampanya etiketiyle mağazaya yönlendirir. Site denetimi 4 sayfayı kontrol ediyor.
