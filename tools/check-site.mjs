@@ -4,7 +4,10 @@ import { readFileSync, existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
 const root = process.cwd();
-const pages = ['index.html', 'privacy/index.html', 'support/index.html', 'indir/index.html'];
+const pages = [
+  'index.html', 'privacy/index.html', 'support/index.html', 'indir/index.html',
+  '101-okey-puan-hesaplama/index.html',
+];
 const required = [
   ...pages, 'CNAME', 'app-ads.txt', '.nojekyll', 'assets/site.css',
   'favicon.svg', 'assets/apple-touch-icon.png', 'assets/og.png', 'robots.txt', 'sitemap.xml',
