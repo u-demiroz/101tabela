@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>101 Tabela'yı indir</title>
+  <meta name="description" content="101 Okey puan tutma uygulaması 101 Tabela: girişsiz, internetsiz, tek telefonda tabela. Ücretsiz indir.">
+  <link rel="canonical" href="https://101tabela.app/indir/">
+  <meta property="og:title" content="101 Tabela: 101 Okey puan tablosu">
+  <meta property="og:description" content="Kâğıt kalem yok: el el puan, ceza, parti ve maç sonucu tek telefonda. Ücretsiz.">
+  <meta property="og:url" content="https://101tabela.app/indir/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="101 Tabela">
+  <meta property="og:image" content="https://101tabela.app/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="apple-itunes-app" content="app-id=6761936487">
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    .dl { max-width: 520px; margin: 0 auto; padding: 48px 16px 64px; text-align: center; }
+    .dl h1 { font-size: 30px; font-weight: 800; line-height: 1.2; margin-bottom: 12px; }
+    .dl p { color: #94a3b8; line-height: 1.7; margin-bottom: 28px; }
+    .btn { display: block; padding: 16px 20px; border-radius: 14px; font-weight: 700; text-decoration: none; margin-bottom: 12px; }
+    .btn.primary { background: #f59e0b; color: #0a0a0a; }
+    .btn.soon { border: 1px solid #1e1e1e; color: #64748b; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="logo" href="/">101 Tabela</a>
+    <span class="links"><a href="/support/">Destek</a><a href="/privacy/">Gizlilik</a></span>
+  </nav>
+
+  <main class="dl">
+    <div style="font-size:64px">🀄</div>
+    <h1>Tabelayı telefonda tut</h1>
+    <p>101 Okey için puan tablosu: el el puan, ceza, eşli veya tekli, parti ve maç sonucu. Giriş ve internet gerekmez. Ücretsiz.</p>
+    <a id="ios" class="btn primary" href="https://apps.apple.com/tr/app/101-tabela/id6761936487?ct=paylasim">App Store'dan indir</a>
+    <span id="android" class="btn soon">Android sürümü yakında</span>
+  </main>
+
+  <footer><a href="/">101tabela.app</a></footer>
+
+  <script>
+    // Shared result links land here. iPhone/iPad visitors go straight to the
+    // App Store. Apple attributes the "ct" campaign in App Analytics only
+    // together with the team's provider token: fill PT from App Store
+    // Connect -> App Analytics -> Campaign Generator (public, not a secret).
+    // Android: set PLAY once the Play listing is live.
+    (function () {
+      var PT = '';
+      var PLAY = '';
+      var ios = document.getElementById('ios');
+      var campaign = (location.search.match(/[?&]k=([a-z0-9_-]{1,40})/) || [])[1] || 'paylasim';
+      var url = 'https://apps.apple.com/tr/app/101-tabela/id6761936487?ct=' + campaign + (PT ? '&pt=' + PT + '&mt=8' : '');
+      ios.href = url;
+      if (PLAY) {
+        var a = document.getElementById('android');
+        var link = document.createElement('a');
+        link.className = 'btn primary';
+        link.textContent = "Google Play'den indir";
+        link.href = PLAY + (PLAY.indexOf('?') < 0 ? '?' : '&') + 'referrer=utm_source%3D' + campaign;
+        a.parentNode.replaceChild(link, a);
+      }
+      var ua = navigator.userAgent || '';
+      var isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      if (isIOS) location.replace(url);
+      else if (PLAY && /Android/.test(ua)) location.replace(PLAY);
+    })();
+  </script>
+</body>
+</html>
