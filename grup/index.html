@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>101 Tabela grubuna katıl</title>
+  <meta name="description" content="Arkadaşın seni 101 Tabela'da bir gruba çağırdı. Uygulamayı ücretsiz indir, Ligim → Koda Katıl ile grup kodunu yaz ve masadaki arkadaşlarınla aynı grupta ol.">
+  <link rel="canonical" href="https://101tabela.app/grup/">
+  <meta property="og:title" content="101 Tabela: grubuna katıl">
+  <meta property="og:description" content="Masadaki arkadaşların seni bekliyor. Uygulamayı indir, grup koduyla katıl.">
+  <meta property="og:url" content="https://101tabela.app/grup/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="101 Tabela">
+  <meta property="og:image" content="https://101tabela.app/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="apple-itunes-app" content="app-id=6761936487">
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    .dl { max-width: 520px; margin: 0 auto; padding: 48px 16px 64px; text-align: center; }
+    .dl h1 { font-size: 30px; font-weight: 800; line-height: 1.2; margin-bottom: 12px; }
+    .dl p { color: #94a3b8; line-height: 1.7; margin-bottom: 24px; }
+    .code { font: 800 44px/1.1 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 6px; color: #f59e0b;
+            border: 1px dashed #334155; border-radius: 14px; padding: 18px 12px; margin: 0 0 12px; word-break: break-all; }
+    .btn { display: block; width: 100%; padding: 16px 20px; border-radius: 14px; font: inherit; font-weight: 700;
+           text-decoration: none; margin-bottom: 12px; cursor: pointer; border: 0; box-sizing: border-box; }
+    .btn.primary { background: #f59e0b; color: #0a0a0a; }
+    .btn.ghost { background: transparent; border: 1px solid #334155; color: #e2e8f0; }
+    .steps { text-align: left; color: #cbd5e1; line-height: 1.8; margin: 8px 0 28px; padding-left: 22px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="logo" href="/">101 Tabela</a>
+    <span class="links"><a href="/support/">Destek</a><a href="/privacy/">Gizlilik</a></span>
+  </nav>
+
+  <main class="dl">
+    <div style="font-size:64px">🀄</div>
+    <h1>Grubuna katıl</h1>
+    <p>Arkadaşın seni 101 Tabela'da bir gruba çağırdı. Uygulamayı indir, aşağıdaki kodla katıl.</p>
+
+    <section id="with-code" class="hidden">
+      <div id="code" class="code" aria-label="Grup kodu"></div>
+      <button id="copy" class="btn ghost" type="button">Kodu kopyala</button>
+    </section>
+    <p id="no-code">Bu bağlantıda grup kodu yok. Kodu, seni çağıran arkadaşından iste: grup sayfasında büyük harflerle yazar.</p>
+
+    <ol class="steps">
+      <li>101 Tabela'yı indir (ücretsiz).</li>
+      <li>Giriş yap, sonra <strong>Ligim → + → Koda Katıl</strong>.</li>
+      <li>Kodu yaz veya bu sayfanın bağlantısını yapıştır.</li>
+    </ol>
+
+    <a id="ios" class="btn primary" href="https://apps.apple.com/tr/app/101-tabela/id6761936487?ct=grup">App Store'dan indir</a>
+  </main>
+
+  <footer><a href="/">101tabela.app</a> · <a href="/101-okey-puan-hesaplama/">101 puan hesaplama</a></footer>
+
+  <script>
+    // Group invite links shared from the app: /grup/?kod=ABC234.
+    // The code is shown big (to type in "Koda Katıl") and can be copied.
+    // No automatic redirect: the visitor needs to see the code first.
+    // Alphabet matches the app (lib/core/groups/invite_code.dart): no 0/O/1/I.
+    (function () {
+      var PT = ''; // App Store provider token (public), same as /indir/.
+      var m = location.search.match(/[?&](?:kod|k)=([^&#]{1,20})/);
+      var raw = m ? decodeURIComponent(m[1]) : '';
+      var code = raw.toUpperCase().replace(/[\s\-_.]/g, '');
+      if (!/^[A-HJ-NP-Z2-9]{6}$/.test(code)) code = '';
+
+      var ios = document.getElementById('ios');
+      ios.href = 'https://apps.apple.com/tr/app/101-tabela/id6761936487?ct=grup' + (PT ? '&pt=' + PT + '&mt=8' : '');
+
+      if (!code) return;
+      document.getElementById('no-code').classList.add('hidden');
+      document.getElementById('with-code').classList.remove('hidden');
+      document.getElementById('code').textContent = code.slice(0, 3) + ' ' + code.slice(3);
+      document.title = '101 Tabela grubuna katıl: ' + code;
+
+      var btn = document.getElementById('copy');
+      btn.addEventListener('click', function () {
+        var done = function () { btn.textContent = 'Kopyalandı ✓'; };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(code).then(done, function () { btn.textContent = code; });
+        } else {
+          btn.textContent = code;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
