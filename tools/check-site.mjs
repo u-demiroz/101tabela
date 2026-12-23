@@ -7,6 +7,7 @@ const root = process.cwd();
 const pages = [
   'index.html', 'privacy/index.html', 'support/index.html', 'indir/index.html',
   '101-okey-puan-hesaplama/index.html', 'grup/index.html', 'terms/index.html',
+  'masa/index.html',
 ];
 const required = [
   ...pages, 'CNAME', 'app-ads.txt', '.nojekyll', 'assets/site.css',
