@@ -21,7 +21,7 @@
 
     <section id="tr" lang="tr">
       <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-      <p class="muted">Son güncelleme: 21 Aralık 2026</p>
+      <p class="muted">Son güncelleme: 27 Aralık 2026</p>
 
       <p>Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) m.10 uyarınca aydınlatma metni ve aynı zamanda 101 Tabela mobil uygulamasının ve 101tabela.app sitesinin gizlilik politikasıdır. Hangi verilerin, hangi amaçla ve hangi hukuki sebeple işlendiğini, kimlere aktarıldığını ve haklarınızı anlatır. Uygulamanın kullanımı ayrıca <a href="/terms/">Kullanım Şartları</a>'na tabidir.</p>
 
@@ -39,9 +39,10 @@
       <p>Hesapsız tabela modunda girdiğiniz oyuncu ve takım adları, el puanları, cezalar ve maç sonuçları cihazınızın yerel depolama alanında tutulur. Bu veriler bize gönderilmez. Uygulamayı silerseniz bu veriler de silinir.</p>
 
       <h2>3. Hesap açarsanız saklanan veriler</h2>
-      <p>Profil, arkadaşlar, ortak masa (QR veya kodla katılma) ve lig özellikleri için Google Firebase (Firebase Authentication ve Cloud Firestore) kullanılır. Bu durumda şunlar saklanır:</p>
+      <p>Profil, arkadaşlar, ortak masa (QR veya kodla katılma) ve lig özellikleri için Google Firebase (Firebase Authentication, Cloud Firestore ve profil fotoğrafı için Cloud Storage) kullanılır. Bu durumda şunlar saklanır:</p>
       <ul>
-        <li><strong>Hesap bilgileri:</strong> e-posta adresiniz (e-postayla kayıt olduysanız; yalnızca giriş için Firebase Authentication'da tutulur, diğer kullanıcılara gösterilmez; şifreniz Firebase tarafından şifrelenmiş olarak tutulur, biz göremeyiz), görünen adınız, kullanıcı adınız, varsa profil fotoğrafı bağlantısı, hesap oluşturma tarihi. Misafir girişinde e-posta alınmaz.</li>
+        <li><strong>Hesap bilgileri:</strong> e-posta adresiniz (e-postayla kayıt olduysanız; yalnızca giriş için Firebase Authentication'da tutulur, diğer kullanıcılara gösterilmez; şifreniz Firebase tarafından şifrelenmiş olarak tutulur, biz göremeyiz), görünen adınız, kullanıcı adınız, hesap oluşturma tarihi. Misafir girişinde e-posta alınmaz.</li>
+        <li><strong>Profil fotoğrafı (isteğe bağlı):</strong> yalnızca siz profil sayfasından bir fotoğraf çeker veya seçerseniz yüklenir. Fotoğraf telefonunuzda en fazla 512 piksele küçültülür, konum gibi ek bilgileri gönderilmez ve Firebase Cloud Storage'da tutulur; arkadaşlarınıza ve gruplarınızdaki oyunculara görünür. Kamera ve fotoğraf izni yalnızca fotoğraf seçerken istenir. Fotoğrafı profil sayfasından istediğiniz an kaldırabilirsiniz; kaldırınca dosya da silinir.</li>
         <li><strong>Oyun verileri:</strong> katıldığınız masalar, el puanları, cezalar, masaya gönderilen tepkiler, oyun geçmişi, istatistikler (oyun/galibiyet sayısı, seri) ve rozetler.</li>
         <li><strong>Sosyal veriler:</strong> arkadaşlık istekleri ve arkadaş listeniz, üyesi olduğunuz lig/gruplar ve bu gruplardaki sonuçlarınız. Görünen adınız, kullanıcı adınız, istatistikleriniz ve rozetleriniz arkadaş araması için uygulamanın diğer kayıtlı kullanıcılarına görünür; masa ve oyun sonuçlarınız o masadaki oyunculara görünür.</li>
       </ul>
@@ -66,7 +67,7 @@
       <h2>7. Kimlere ve hangi ülkelere aktarılır</h2>
       <p>Kişisel verileriniz satılmaz. Yalnızca hizmetin çalışması için gereken ölçüde şu hizmet sağlayıcılara aktarılır; bu sağlayıcılar verileri kendi gizlilik politikalarına ve veri işleme şartlarına göre işler:</p>
       <ul>
-        <li><strong>Google</strong> (Firebase Authentication, Cloud Firestore, Firebase Analytics, AdMob): hesap ve oyun verilerinin saklanması, istatistik ve reklam. Sunucular ABD, AB ve Google'ın diğer veri merkezlerinde olabilir.</li>
+        <li><strong>Google</strong> (Firebase Authentication, Cloud Firestore, Cloud Storage, Firebase Analytics, AdMob): hesap ve oyun verilerinin saklanması, istatistik ve reklam. Sunucular ABD, AB ve Google'ın diğer veri merkezlerinde olabilir.</li>
         <li><strong>Yandex</strong> (AppMetrica): kullanım istatistikleri ve çökme kayıtları. Sunucular Türkiye dışındadır.</li>
         <li><strong>Meta</strong> (Facebook App Events): uygulama kurulum ve kullanım olayları. Sunucular ABD ve AB'dedir.</li>
         <li><strong>Apple ve Google</strong> (uygulama mağazaları ve işletim sistemi): uygulamanın dağıtımı ve izin pencereleri; bu şirketler kendi hizmetleri kapsamında veri sorumlusudur.</li>
@@ -75,7 +76,7 @@
       <p>Bu sağlayıcıların sunucuları Türkiye dışında olduğu için verileriniz yurt dışına aktarılır. Aktarım, KVKK m.9 ve GDPR'ın yurt dışına aktarım hükümleri çerçevesinde ve sağlayıcıların veri işleme şartlarında yer alan güvencelere (AB için Avrupa Komisyonu standart sözleşme hükümleri) dayanılarak yapılır. Aktarım hakkında bilgi almak için bize yazabilirsiniz.</p>
 
       <h2>8. Saklama süresi ve hesap silme</h2>
-      <p>Hesap verileriniz hesabınız açık olduğu sürece saklanır. Hesabınızı uygulamada ana ekranın altındaki <strong>"Hesabı Kalıcı Olarak Sil"</strong> bağlantısıyla silebilirsiniz. Silme işlemi oturum hesabınızı (e-posta dahil) siler; profilinizdeki ad, kullanıcı adı ve fotoğraf kaldırılır ve profil "(Silinen Kullanıcı)" olarak anonimleştirilir. Başkalarıyla oynadığınız geçmiş oyunların kayıtlarında adınız "(Silinen Kullanıcı)" olarak değiştirilir; puanlar diğer oyuncuların geçmişinin parçası olduğu için kalır. Uygulamaya erişemiyorsanız <a href="mailto:hello@tulpara.com?subject=101%20Tabela%20hesap%20silme">hello@tulpara.com</a> adresine hesabınızın e-postasından yazarak silme isteyebilirsiniz; istekler 30 gün içinde yerine getirilir.</p>
+      <p>Hesap verileriniz hesabınız açık olduğu sürece saklanır. Hesabınızı uygulamada ana ekranın altındaki <strong>"Hesabı Kalıcı Olarak Sil"</strong> bağlantısıyla silebilirsiniz. Silme işlemi oturum hesabınızı (e-posta dahil) siler; profilinizdeki ad, kullanıcı adı ve fotoğraf (dosyasıyla birlikte) kaldırılır ve profil "(Silinen Kullanıcı)" olarak anonimleştirilir. Başkalarıyla oynadığınız geçmiş oyunların kayıtlarında adınız "(Silinen Kullanıcı)" olarak değiştirilir; puanlar diğer oyuncuların geçmişinin parçası olduğu için kalır. Uygulamaya erişemiyorsanız <a href="mailto:hello@tulpara.com?subject=101%20Tabela%20hesap%20silme">hello@tulpara.com</a> adresine hesabınızın e-postasından yazarak silme isteyebilirsiniz; istekler 30 gün içinde yerine getirilir.</p>
 
       <h2>9. Haklarınız (KVKK m.11, GDPR)</h2>
       <p>Veri sorumlusuna başvurarak:</p>
@@ -110,7 +111,7 @@
 
     <section id="en" lang="en">
       <h1>Privacy Policy</h1>
-      <p class="muted">Last updated: 21 December 2026</p>
+      <p class="muted">Last updated: 27 December 2026</p>
 
       <p>This policy explains what personal data the 101 Tabela mobile app and the 101tabela.app website process, for which purposes and on which legal grounds, who receives it and what your rights are. It also serves as the information notice under Türkiye's data protection law (KVKK, Law No. 6698, Art. 10). Use of the app is also subject to the <a href="/terms/#en">Terms of Use</a>.</p>
 
@@ -128,9 +129,10 @@
       <p>Player and team names, hand scores, penalties and match results you enter in account-free scoreboard mode are stored in your device's local storage. They are not sent to us and are removed when you delete the app.</p>
 
       <h2>3. Data stored if you create an account</h2>
-      <p>Profiles, friends, shared tables (joining by QR code or table code) and leagues use Google Firebase (Firebase Authentication and Cloud Firestore). In that case we store:</p>
+      <p>Profiles, friends, shared tables (joining by QR code or table code) and leagues use Google Firebase (Firebase Authentication, Cloud Firestore and, for profile photos, Cloud Storage). In that case we store:</p>
       <ul>
-        <li><strong>Account data:</strong> your email address (if you sign up with email; kept only in Firebase Authentication for sign-in and never shown to other users; your password is held by Firebase in hashed form and is never visible to us), display name, username, profile photo link if any, and account creation date. Guest sign-in collects no email.</li>
+        <li><strong>Account data:</strong> your email address (if you sign up with email; kept only in Firebase Authentication for sign-in and never shown to other users; your password is held by Firebase in hashed form and is never visible to us), display name, username and account creation date. Guest sign-in collects no email.</li>
+        <li><strong>Profile photo (optional):</strong> uploaded only if you take or choose a photo on your profile page. It is scaled down to at most 512 pixels on your phone, sent without extra data such as location, and kept in Firebase Cloud Storage; your friends and the players in your groups can see it. Camera and photo access is asked only when you pick a photo. You can remove it from your profile page at any time; removing it deletes the file.</li>
         <li><strong>Game data:</strong> tables you joined, hand scores, penalties, reactions sent at the table, game history, statistics (games, wins, streaks) and badges.</li>
         <li><strong>Social data:</strong> friend requests and your friends list, the leagues/groups you belong to and your results in them. Your display name, username, statistics and badges are visible to other registered users for friend search; table and game results are visible to the players at that table.</li>
       </ul>
@@ -155,7 +157,7 @@
       <h2>7. Recipients and international transfers</h2>
       <p>We do not sell your personal data. It is shared only as far as needed to run the service, with these service providers, which process it under their own privacy policies and data processing terms:</p>
       <ul>
-        <li><strong>Google</strong> (Firebase Authentication, Cloud Firestore, Firebase Analytics, AdMob): storing account and game data, statistics and ads. Servers may be in the US, the EU and other Google data centres.</li>
+        <li><strong>Google</strong> (Firebase Authentication, Cloud Firestore, Cloud Storage, Firebase Analytics, AdMob): storing account and game data, statistics and ads. Servers may be in the US, the EU and other Google data centres.</li>
         <li><strong>Yandex</strong> (AppMetrica): usage statistics and crash reports. Servers are outside Türkiye.</li>
         <li><strong>Meta</strong> (Facebook App Events): app install and usage events. Servers are in the US and the EU.</li>
         <li><strong>Apple and Google</strong> (app stores and operating systems): distributing the app and permission dialogs; they act as controllers for their own services.</li>
@@ -164,7 +166,7 @@
       <p>Because these providers' servers are outside Türkiye (and in some cases outside the EU), your data is transferred internationally. Transfers are made under the international transfer rules of the GDPR and KVKK Art. 9, relying on the safeguards in the providers' data processing terms (for the EU, the European Commission's standard contractual clauses). Contact us for more information about transfers.</p>
 
       <h2>8. Retention and account deletion</h2>
-      <p>Account data is kept while your account exists. You can delete your account in the app with the <strong>"Hesabı Kalıcı Olarak Sil"</strong> (Delete account permanently) link at the bottom of the home screen. This deletes your sign-in account (including your email); the name, username and photo on your profile are removed and the profile is anonymised as "(Silinen Kullanıcı)" (deleted user). In records of past games you played with others, your name is changed to "(Silinen Kullanıcı)"; the scores remain because they are part of the other players' history. If you cannot access the app, email <a href="mailto:hello@tulpara.com?subject=101%20Tabela%20account%20deletion">hello@tulpara.com</a> from your account's email address to request deletion; requests are completed within 30 days.</p>
+      <p>Account data is kept while your account exists. You can delete your account in the app with the <strong>"Hesabı Kalıcı Olarak Sil"</strong> (Delete account permanently) link at the bottom of the home screen. This deletes your sign-in account (including your email); the name, username and photo (including the file) on your profile are removed and the profile is anonymised as "(Silinen Kullanıcı)" (deleted user). In records of past games you played with others, your name is changed to "(Silinen Kullanıcı)"; the scores remain because they are part of the other players' history. If you cannot access the app, email <a href="mailto:hello@tulpara.com?subject=101%20Tabela%20account%20deletion">hello@tulpara.com</a> from your account's email address to request deletion; requests are completed within 30 days.</p>
 
       <h2>9. Your rights</h2>
       <p>You have the right to access your personal data and information about its processing; to know its purposes and recipients (in Türkiye or abroad); to have it corrected, erased or destroyed and to have recipients notified of this; to restrict processing and to receive your data in a portable format (GDPR); to object to processing, including to a result against you arising solely from automated analysis; to withdraw consent where processing is based on consent; and to claim compensation for damage caused by unlawful processing.</p>
