@@ -9,8 +9,14 @@ const pages = [
   '101-okey-puan-hesaplama/index.html', 'grup/index.html', 'terms/index.html',
   'masa/index.html',
 ];
+// Redirect-only pages: checked like the others, but kept out of search
+// (noindex, not in the sitemap). /izle/ sends visitors without the app
+// straight to the App Store; with the app the universal link opens it.
+const redirectPages = ['izle/index.html'];
+const aasa = '.well-known/apple-app-site-association';
+const APP_ID = '723E3F62A3.com.ugurdemiroz.okeytabela';
 const required = [
-  ...pages, 'CNAME', 'app-ads.txt', '.nojekyll', 'assets/site.css',
+  ...pages, ...redirectPages, aasa, 'CNAME', 'app-ads.txt', '.nojekyll', 'assets/site.css',
   'favicon.svg', 'assets/apple-touch-icon.png', 'assets/og.png', 'robots.txt', 'sitemap.xml',
 ];
 const SITE = 'https://101tabela.app';
@@ -26,7 +32,7 @@ function resolves(url) {
   return statSync(p).isDirectory() ? existsSync(join(p, 'index.html')) : true;
 }
 
-for (const page of pages) {
+for (const page of [...pages, ...redirectPages]) {
   if (!existsSync(join(root, page))) continue;
   const html = readFileSync(join(root, page), 'utf8');
   if (!/<title>[^<]+<\/title>/.test(html)) errors.push(`${page}: no <title>`);
@@ -55,6 +61,27 @@ for (const page of pages) {
   }
 }
 
+for (const page of redirectPages) {
+  if (!existsSync(join(root, page))) continue;
+  const html = readFileSync(join(root, page), 'utf8');
+  if (!/name="robots" content="noindex"/.test(html)) errors.push(`${page}: redirect page must be noindex`);
+  if (!/apps\.apple\.com\/[a-z]{2}\/app\/101-tabela\/id6761936487/.test(html)) errors.push(`${page}: no App Store redirect`);
+}
+
+// Universal links (live watch): valid JSON, our app ID, and only the paths
+// the app handles (lib/app/deep_link.dart in okey_tabela: /izle only).
+if (existsSync(join(root, aasa))) {
+  try {
+    const details = JSON.parse(readFileSync(join(root, aasa), 'utf8')).applinks?.details ?? [];
+    const ids = details.flatMap((d) => d.appIDs ?? (d.appID ? [d.appID] : []));
+    if (!ids.length || ids.some((id) => id !== APP_ID)) errors.push(`${aasa}: app ID must be ${APP_ID}`);
+    const paths = details.flatMap((d) => [...(d.components ?? []).map((c) => c['/']), ...(d.paths ?? [])]);
+    if (!paths.includes('/izle/*')) errors.push(`${aasa}: /izle/* missing`);
+    for (const p of paths) if (!/^\/izle(\/\*)?$/.test(p)) errors.push(`${aasa}: unexpected path ${p} (the app only handles /izle)`);
+  } catch (e) {
+    errors.push(`${aasa}: invalid JSON (${e.message})`);
+  }
+}
 // Every page is in the sitemap, and robots.txt points at it.
 const sitemap = existsSync(join(root, 'sitemap.xml')) ? readFileSync(join(root, 'sitemap.xml'), 'utf8') : '';
 for (const page of pages) {
@@ -66,4 +93,4 @@ if (existsSync(join(root, 'robots.txt')) && !readFileSync(join(root, 'robots.txt
 }
 
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
-console.log(`OK: ${pages.length} pages, all internal links resolve.`);
+console.log(`OK: ${pages.length} pages + ${redirectPages.length} redirect, AASA ok, all internal links resolve.`);
