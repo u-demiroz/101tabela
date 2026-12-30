@@ -21,7 +21,7 @@
 
     <section id="tr" lang="tr">
       <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-      <p class="muted">Son güncelleme: 28 Aralık 2026</p>
+      <p class="muted">Son güncelleme: 30 Aralık 2026</p>
 
       <p>Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) m.10 uyarınca aydınlatma metni ve aynı zamanda 101 Tabela mobil uygulamasının ve 101tabela.app sitesinin gizlilik politikasıdır. Hangi verilerin, hangi amaçla ve hangi hukuki sebeple işlendiğini, kimlere aktarıldığını ve haklarınızı anlatır. Uygulamanın kullanımı ayrıca <a href="/terms/">Kullanım Şartları</a>'na tabidir.</p>
 
@@ -44,6 +44,7 @@
         <li><strong>Hesap bilgileri:</strong> e-posta adresiniz (e-postayla kayıt olduysanız; yalnızca giriş için Firebase Authentication'da tutulur, diğer kullanıcılara gösterilmez; şifreniz Firebase tarafından şifrelenmiş olarak tutulur, biz göremeyiz), görünen adınız, kullanıcı adınız, hesap oluşturma tarihi. Misafir girişinde e-posta alınmaz.</li>
         <li><strong>Profil fotoğrafı (isteğe bağlı):</strong> yalnızca siz profil sayfasından bir fotoğraf çeker veya seçerseniz yüklenir. Fotoğraf telefonunuzda en fazla 512 piksele küçültülür, konum gibi ek bilgileri gönderilmez ve Firebase Cloud Storage'da tutulur; arkadaşlarınıza ve gruplarınızdaki oyunculara görünür. Kamera ve fotoğraf izni yalnızca fotoğraf seçerken istenir. Fotoğrafı profil sayfasından istediğiniz an kaldırabilirsiniz; kaldırınca dosya da silinir.</li>
         <li><strong>Canlı izleme (isteğe bağlı):</strong> tabelayı tutan kişi "QR okut"u açarsa veya kurulumda bir arkadaşını oyuncuya bağlarsa, o maçın tabelası (oyuncu ve takım adları, el puanları, cezalar, parti sonuçları) masadakilerin kendi telefonlarından izleyebilmesi için Cloud Firestore'a yazılır. Kayda yalnızca izleme kodunu (QR veya bağlantı) bilenler ve bağlanan arkadaşlar erişebilir; listelenemez. Tabelayı tutan telefon bunun için ayrı, e-postasız anonim bir oturum kullanır. Kayıt en geç 24 saat sonra süresi dolmuş sayılır ve otomatik silinir.</li>
+        <li><strong>Bildirimler (isteğe bağlı):</strong> bir arkadaşınızın tuttuğu maçta oyuncuya bağlıysanız ve bildirim izni verirseniz, telefonunuzun bildirim adresi (Firebase Cloud Messaging belirteci) hesabınızla birlikte Cloud Firestore'da tutulur; yalnızca "Dağıtma sırası sende" bildirimi için kullanılır. Bunun için tabelada sıradaki eli dağıtacak bağlı hesap canlı izleme kaydına yazılır. Bildirim iznini telefonunuzun ayarlarından istediğiniz an kapatabilirsiniz; hesabınızı silince belirteçler de silinir.</li>
         <li><strong>Maç kayıtları:</strong> kurulumda hesabıyla bağlanan oyuncuların biten maçı, profillerindeki maç listesi ve galibiyet sayısı için saklanır: taraf adları, bağlı hesaplar, parti skoru ve kazanan (el puanları ve cezalar yok). Kayda yalnızca o maçtaki hesaplar erişebilir; kaydı yazan silebilir, maçta oynamayan biri yazdıysa maçtaki oyuncular da kendi profilinden silebilir.</li>
         <li><strong>Oyun verileri:</strong> katıldığınız masalar, el puanları, cezalar, masaya gönderilen tepkiler, oyun geçmişi, istatistikler (oyun/galibiyet sayısı, seri) ve rozetler.</li>
         <li><strong>Sosyal veriler:</strong> arkadaşlık istekleri ve arkadaş listeniz, üyesi olduğunuz lig/gruplar ve bu gruplardaki sonuçlarınız. Görünen adınız, kullanıcı adınız, istatistikleriniz ve rozetleriniz arkadaş araması için uygulamanın diğer kayıtlı kullanıcılarına görünür; masa ve oyun sonuçlarınız o masadaki oyunculara görünür.</li>
@@ -69,10 +70,10 @@
       <h2>7. Kimlere ve hangi ülkelere aktarılır</h2>
       <p>Kişisel verileriniz satılmaz. Yalnızca hizmetin çalışması için gereken ölçüde şu hizmet sağlayıcılara aktarılır; bu sağlayıcılar verileri kendi gizlilik politikalarına ve veri işleme şartlarına göre işler:</p>
       <ul>
-        <li><strong>Google</strong> (Firebase Authentication, Cloud Firestore, Cloud Storage, Firebase Analytics, AdMob): hesap ve oyun verilerinin saklanması, istatistik ve reklam. Sunucular ABD, AB ve Google'ın diğer veri merkezlerinde olabilir.</li>
+        <li><strong>Google</strong> (Firebase Authentication, Cloud Firestore, Cloud Storage, Cloud Functions, Cloud Messaging, Firebase Analytics, AdMob): hesap ve oyun verilerinin saklanması, istatistik ve reklam. Sunucular ABD, AB ve Google'ın diğer veri merkezlerinde olabilir.</li>
         <li><strong>Yandex</strong> (AppMetrica): kullanım istatistikleri ve çökme kayıtları. Sunucular Türkiye dışındadır.</li>
         <li><strong>Meta</strong> (Facebook App Events): uygulama kurulum ve kullanım olayları. Sunucular ABD ve AB'dedir.</li>
-        <li><strong>Apple ve Google</strong> (uygulama mağazaları ve işletim sistemi): uygulamanın dağıtımı ve izin pencereleri; bu şirketler kendi hizmetleri kapsamında veri sorumlusudur.</li>
+        <li><strong>Apple ve Google</strong> (uygulama mağazaları ve işletim sistemi): uygulamanın dağıtımı, izin pencereleri ve bildirimlerin telefona iletilmesi (Apple Push Notification service); bu şirketler kendi hizmetleri kapsamında veri sorumlusudur.</li>
         <li>Kanunen yetkili kamu kurum ve kuruluşları: hukuki bir talep olursa, yalnızca istenen ölçüde.</li>
       </ul>
       <p>Bu sağlayıcıların sunucuları Türkiye dışında olduğu için verileriniz yurt dışına aktarılır. Aktarım, KVKK m.9 ve GDPR'ın yurt dışına aktarım hükümleri çerçevesinde ve sağlayıcıların veri işleme şartlarında yer alan güvencelere (AB için Avrupa Komisyonu standart sözleşme hükümleri) dayanılarak yapılır. Aktarım hakkında bilgi almak için bize yazabilirsiniz.</p>
@@ -113,7 +114,7 @@
 
     <section id="en" lang="en">
       <h1>Privacy Policy</h1>
-      <p class="muted">Last updated: 28 December 2026</p>
+      <p class="muted">Last updated: 30 December 2026</p>
 
       <p>This policy explains what personal data the 101 Tabela mobile app and the 101tabela.app website process, for which purposes and on which legal grounds, who receives it and what your rights are. It also serves as the information notice under Türkiye's data protection law (KVKK, Law No. 6698, Art. 10). Use of the app is also subject to the <a href="/terms/#en">Terms of Use</a>.</p>
 
@@ -136,6 +137,7 @@
         <li><strong>Account data:</strong> your email address (if you sign up with email; kept only in Firebase Authentication for sign-in and never shown to other users; your password is held by Firebase in hashed form and is never visible to us), display name, username and account creation date. Guest sign-in collects no email.</li>
         <li><strong>Profile photo (optional):</strong> uploaded only if you take or choose a photo on your profile page. It is scaled down to at most 512 pixels on your phone, sent without extra data such as location, and kept in Firebase Cloud Storage; your friends and the players in your groups can see it. Camera and photo access is asked only when you pick a photo. You can remove it from your profile page at any time; removing it deletes the file.</li>
         <li><strong>Live watching (optional):</strong> if the scorekeeper opens "QR okut" (show QR) or links a friend to a player at setup, that match's score sheet (player and team names, hand scores, penalties, round results) is written to Cloud Firestore so the people at the table can follow it on their own phones. Only people who have the watch code (QR or link) and the linked friends can open it; it cannot be listed. The scorekeeper's phone uses a separate anonymous session without email for this. The record expires after at most 24 hours and is deleted automatically.</li>
+        <li><strong>Notifications (optional):</strong> if you are linked to a player in a match a friend is keeping and you allow notifications, your phone's notification address (Firebase Cloud Messaging token) is stored with your account in Cloud Firestore and used only for the "Dağıtma sırası sende" (your turn to deal) notification. For this, the linked account that deals the next hand is written to the live watching record. You can turn notifications off in your phone's settings at any time; the tokens are deleted when you delete your account.</li>
         <li><strong>Match records:</strong> when players are linked to their accounts at setup, the finished match is kept for their profile's match list and win count: side names, linked accounts, round score and winner (no hand scores or penalties). Only the accounts in that match can read it; the person who recorded it can delete it, and if they did not play in the match, the players in it can also delete it from their profile.</li>
         <li><strong>Game data:</strong> tables you joined, hand scores, penalties, reactions sent at the table, game history, statistics (games, wins, streaks) and badges.</li>
         <li><strong>Social data:</strong> friend requests and your friends list, the leagues/groups you belong to and your results in them. Your display name, username, statistics and badges are visible to other registered users for friend search; table and game results are visible to the players at that table.</li>
@@ -161,10 +163,10 @@
       <h2>7. Recipients and international transfers</h2>
       <p>We do not sell your personal data. It is shared only as far as needed to run the service, with these service providers, which process it under their own privacy policies and data processing terms:</p>
       <ul>
-        <li><strong>Google</strong> (Firebase Authentication, Cloud Firestore, Cloud Storage, Firebase Analytics, AdMob): storing account and game data, statistics and ads. Servers may be in the US, the EU and other Google data centres.</li>
+        <li><strong>Google</strong> (Firebase Authentication, Cloud Firestore, Cloud Storage, Cloud Functions, Cloud Messaging, Firebase Analytics, AdMob): storing account and game data, statistics and ads. Servers may be in the US, the EU and other Google data centres.</li>
         <li><strong>Yandex</strong> (AppMetrica): usage statistics and crash reports. Servers are outside Türkiye.</li>
         <li><strong>Meta</strong> (Facebook App Events): app install and usage events. Servers are in the US and the EU.</li>
-        <li><strong>Apple and Google</strong> (app stores and operating systems): distributing the app and permission dialogs; they act as controllers for their own services.</li>
+        <li><strong>Apple and Google</strong> (app stores and operating systems): distributing the app, permission dialogs and delivering notifications to the phone (Apple Push Notification service); they act as controllers for their own services.</li>
         <li>Competent public authorities: only if legally required, and only to the extent requested.</li>
       </ul>
       <p>Because these providers' servers are outside Türkiye (and in some cases outside the EU), your data is transferred internationally. Transfers are made under the international transfer rules of the GDPR and KVKK Art. 9, relying on the safeguards in the providers' data processing terms (for the EU, the European Commission's standard contractual clauses). Contact us for more information about transfers.</p>
