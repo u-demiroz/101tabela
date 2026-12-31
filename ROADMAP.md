@@ -30,6 +30,7 @@ Ana ROADMAP uygulama reposunda: `u-demiroz/okey_tabela` → `ROADMAP.md` (ürün
 - [x] P1-5 Gizlilik politikası: AppMetrica (Yandex), çökme kayıtları, reklam geliri, profil sayfasındaki istatistik kapatma anahtarı (14 Ara)
 
 ## Değişiklik günlüğü
+- 2027-01-01: `/privacy/` (TR + EN): maç kaydına, maçtan sonraki 24 saat içinde kendini ekleyen hesap ve sonuç ekranından açılan QR eklendi. Uygulamanın 1.2.9 sürümünden önce birleşmeli.
 - 2026-12-23: P1-8 `/masa/?kod=` online masa davet sayfası; uygulamanın bir sonraki sürümündeki bekleme odası QR'ı buraya gidiyor, sürümden önce birleşmeli.
 - 2026-12-21: P1-7 `/terms/` Kullanım Şartları ve `/privacy/` tam KVKK aydınlatma metni (TR + EN). Uygulama 1.3 sonrası sürümde kayıt ekranı ve Ayarlar bu sayfaya bağlanıyor; site uygulamadan önce canlıya çıkmalı.
 - 2026-12-19: P1-6 `/grup/?kod=` davet sayfası; uygulamanın grup paylaşım metni bu bağlantıya geçiyor (okey_tabela 1.3). Bu PR 1.3 gönderilmeden birleşmeli.
