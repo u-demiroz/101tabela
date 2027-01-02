@@ -21,7 +21,7 @@
 
     <section id="tr" lang="tr">
       <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-      <p class="muted">Son güncelleme: 1 Ocak 2027</p>
+      <p class="muted">Son güncelleme: 2 Ocak 2027</p>
 
       <p>Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) m.10 uyarınca aydınlatma metni ve aynı zamanda 101 Tabela mobil uygulamasının ve 101tabela.app sitesinin gizlilik politikasıdır. Hangi verilerin, hangi amaçla ve hangi hukuki sebeple işlendiğini, kimlere aktarıldığını ve haklarınızı anlatır. Uygulamanın kullanımı ayrıca <a href="/terms/">Kullanım Şartları</a>'na tabidir.</p>
 
@@ -36,7 +36,7 @@
       </ul>
 
       <h2>2. Cihazınızda kalan veriler</h2>
-      <p>Hesapsız tabela modunda girdiğiniz oyuncu ve takım adları, el puanları, cezalar ve maç sonuçları cihazınızın yerel depolama alanında tutulur. Bu veriler bize gönderilmez; tek istisna, aşağıda (bölüm 3) anlatılan canlı izleme ve maç kaydıdır. Uygulamayı silerseniz bu veriler de silinir.</p>
+      <p>Hesapsız tabela modunda girdiğiniz oyuncu ve takım adları, el puanları, cezalar ve maç sonuçları cihazınızın yerel depolama alanında tutulur. Bu veriler bize gönderilmez; tek istisna, aşağıda (bölüm 3) anlatılan canlı izleme, maç kaydı ve grup maç kaydıdır. Uygulamayı silerseniz bu veriler de silinir.</p>
 
       <h2>3. Hesap açarsanız saklanan veriler</h2>
       <p>Profil, arkadaşlar, ortak masa (QR veya kodla katılma) ve lig özellikleri için Google Firebase (Firebase Authentication, Cloud Firestore ve profil fotoğrafı için Cloud Storage) kullanılır. Bu durumda şunlar saklanır:</p>
@@ -46,6 +46,7 @@
         <li><strong>Canlı izleme (isteğe bağlı):</strong> tabelayı tutan kişi "QR okut"u ya da maç sonunda "Bu maçı profiline ekle"yi açarsa veya kurulumda bir arkadaşını oyuncuya bağlarsa, o maçın tabelası (oyuncu ve takım adları, el puanları, cezalar, parti sonuçları) masadakilerin kendi telefonlarından izleyebilmesi için Cloud Firestore'a yazılır. Kayda yalnızca izleme kodunu (QR veya bağlantı) bilenler ve bağlanan arkadaşlar erişebilir; listelenemez. Tabelayı tutan telefon bunun için ayrı, e-postasız anonim bir oturum kullanır. Kayıt en geç 24 saat sonra süresi dolmuş sayılır ve otomatik silinir.</li>
         <li><strong>Bildirimler (isteğe bağlı):</strong> bir arkadaşınızın tuttuğu maçta oyuncuya bağlıysanız ve bildirim izni verirseniz, telefonunuzun bildirim adresi (Firebase Cloud Messaging belirteci) hesabınızla birlikte Cloud Firestore'da tutulur; yalnızca "Dağıtma sırası sende" bildirimi için kullanılır. Bunun için tabelada sıradaki eli dağıtacak bağlı hesap canlı izleme kaydına yazılır. Bildirim iznini telefonunuzun ayarlarından istediğiniz an kapatabilirsiniz; hesabınızı silince belirteçler de silinir.</li>
         <li><strong>Maç kayıtları:</strong> kurulumda hesabıyla bağlanan ya da maç bittikten sonraki 24 saat içinde "Bu maçta oynadım" diyerek kendini ekleyen oyuncuların biten maçı, profillerindeki maç listesi ve galibiyet sayısı için saklanır: taraf adları, bağlı hesaplar, parti skoru ve kazanan (el puanları ve cezalar yok). Kayda yalnızca o maçtaki hesaplar erişebilir; kaydı yazan silebilir, maçta oynamayan biri yazdıysa maçtaki oyuncular da kendi profilinden silebilir.</li>
+        <li><strong>Grup maç kayıtları (isteğe bağlı):</strong> tabelayı tutan kişi kurulumda bir grup seçerse, biten maç o grubun sıralaması için de saklanır: dört oyuncuya kadar yazılan oyuncu adları (hesabı olmayanlar dahil), bağlı hesaplar, parti skoru, kazanan ve maçın tarihi (el puanları ve cezalar yok). Bu kaydı yalnızca grubun üyeleri görür; yanlış bir maçı grubu kuran silebilir. Grup silinince maç kayıtları ve ad listesi de silinir. Adınızın bir grup kaydından silinmesini <a href="mailto:hello@tulpara.com">hello@tulpara.com</a> adresinden isteyebilirsiniz.</li>
         <li><strong>Oyun verileri:</strong> katıldığınız masalar, el puanları, cezalar, masaya gönderilen tepkiler, oyun geçmişi, istatistikler (oyun/galibiyet sayısı, seri) ve rozetler.</li>
         <li><strong>Sosyal veriler:</strong> arkadaşlık istekleri ve arkadaş listeniz, üyesi olduğunuz lig/gruplar ve bu gruplardaki sonuçlarınız. Görünen adınız, kullanıcı adınız, istatistikleriniz ve rozetleriniz arkadaş araması için uygulamanın diğer kayıtlı kullanıcılarına görünür; masa ve oyun sonuçlarınız o masadaki oyunculara görünür.</li>
       </ul>
@@ -79,7 +80,7 @@
       <p>Bu sağlayıcıların sunucuları Türkiye dışında olduğu için verileriniz yurt dışına aktarılır. Aktarım, KVKK m.9 ve GDPR'ın yurt dışına aktarım hükümleri çerçevesinde ve sağlayıcıların veri işleme şartlarında yer alan güvencelere (AB için Avrupa Komisyonu standart sözleşme hükümleri) dayanılarak yapılır. Aktarım hakkında bilgi almak için bize yazabilirsiniz.</p>
 
       <h2>8. Saklama süresi ve hesap silme</h2>
-      <p>Hesap verileriniz hesabınız açık olduğu sürece saklanır. Hesabınızı uygulamada ana ekranın altındaki <strong>"Hesabı Kalıcı Olarak Sil"</strong> bağlantısıyla silebilirsiniz. Silme işlemi oturum hesabınızı (e-posta dahil) siler; profilinizdeki ad, kullanıcı adı ve fotoğraf (dosyasıyla birlikte) kaldırılır ve profil "(Silinen Kullanıcı)" olarak anonimleştirilir. Başkalarıyla oynadığınız geçmiş oyunların kayıtlarında adınız "(Silinen Kullanıcı)" olarak değiştirilir; puanlar diğer oyuncuların geçmişinin parçası olduğu için kalır. Uygulamaya erişemiyorsanız <a href="mailto:hello@tulpara.com?subject=101%20Tabela%20hesap%20silme">hello@tulpara.com</a> adresine hesabınızın e-postasından yazarak silme isteyebilirsiniz; istekler 30 gün içinde yerine getirilir.</p>
+      <p>Hesap verileriniz hesabınız açık olduğu sürece saklanır. Hesabınızı uygulamada ana ekranın altındaki <strong>"Hesabı Kalıcı Olarak Sil"</strong> bağlantısıyla silebilirsiniz. Silme işlemi oturum hesabınızı (e-posta dahil) siler; profilinizdeki ad, kullanıcı adı ve fotoğraf (dosyasıyla birlikte) kaldırılır ve profil "(Silinen Kullanıcı)" olarak anonimleştirilir. Başkalarıyla oynadığınız geçmiş oyunların kayıtlarında adınız "(Silinen Kullanıcı)" olarak değiştirilir; puanlar diğer oyuncuların geçmişinin parçası olduğu için kalır. Grup maç kayıtlarındaki ad, grup silinene ya da siz silinmesini isteyene kadar kalır. Uygulamaya erişemiyorsanız <a href="mailto:hello@tulpara.com?subject=101%20Tabela%20hesap%20silme">hello@tulpara.com</a> adresine hesabınızın e-postasından yazarak silme isteyebilirsiniz; istekler 30 gün içinde yerine getirilir.</p>
 
       <h2>9. Haklarınız (KVKK m.11, GDPR)</h2>
       <p>Veri sorumlusuna başvurarak:</p>
@@ -114,7 +115,7 @@
 
     <section id="en" lang="en">
       <h1>Privacy Policy</h1>
-      <p class="muted">Last updated: 1 January 2027</p>
+      <p class="muted">Last updated: 2 January 2027</p>
 
       <p>This policy explains what personal data the 101 Tabela mobile app and the 101tabela.app website process, for which purposes and on which legal grounds, who receives it and what your rights are. It also serves as the information notice under Türkiye's data protection law (KVKK, Law No. 6698, Art. 10). Use of the app is also subject to the <a href="/terms/#en">Terms of Use</a>.</p>
 
@@ -129,7 +130,7 @@
       </ul>
 
       <h2>2. Data that stays on your device</h2>
-      <p>Player and team names, hand scores, penalties and match results you enter in account-free scoreboard mode are stored in your device's local storage. They are not sent to us, except for live watching and match records described in section 3, and are removed when you delete the app.</p>
+      <p>Player and team names, hand scores, penalties and match results you enter in account-free scoreboard mode are stored in your device's local storage. They are not sent to us, except for live watching, match records and group match records described in section 3, and are removed when you delete the app.</p>
 
       <h2>3. Data stored if you create an account</h2>
       <p>Profiles, friends, shared tables (joining by QR code or table code) and leagues use Google Firebase (Firebase Authentication, Cloud Firestore and, for profile photos, Cloud Storage). In that case we store:</p>
@@ -139,6 +140,7 @@
         <li><strong>Live watching (optional):</strong> if the scorekeeper opens "QR okut" (show QR) or, after the match, "Bu maçı profiline ekle" (add this match to your profile), or links a friend to a player at setup, that match's score sheet (player and team names, hand scores, penalties, round results) is written to Cloud Firestore so the people at the table can follow it on their own phones. Only people who have the watch code (QR or link) and the linked friends can open it; it cannot be listed. The scorekeeper's phone uses a separate anonymous session without email for this. The record expires after at most 24 hours and is deleted automatically.</li>
         <li><strong>Notifications (optional):</strong> if you are linked to a player in a match a friend is keeping and you allow notifications, your phone's notification address (Firebase Cloud Messaging token) is stored with your account in Cloud Firestore and used only for the "Dağıtma sırası sende" (your turn to deal) notification. For this, the linked account that deals the next hand is written to the live watching record. You can turn notifications off in your phone's settings at any time; the tokens are deleted when you delete your account.</li>
         <li><strong>Match records:</strong> when players are linked to their accounts at setup, or add themselves with "Bu maçta oynadım" (I played in this match) within 24 hours after the match, the finished match is kept for their profile's match list and win count: side names, linked accounts, round score and winner (no hand scores or penalties). Only the accounts in that match can read it; the person who recorded it can delete it, and if they did not play in the match, the players in it can also delete it from their profile.</li>
+        <li><strong>Group match records (optional):</strong> if the scorekeeper chooses a group at setup, the finished match is also kept for that group's ranking: the names typed for up to four players (including people without an account), linked accounts, round score, winner and the date of the match (no hand scores or penalties). Only the members of the group can see it; the person who created the group can delete a wrong match. When the group is deleted, its match records and name list are deleted too. You can ask for your name to be removed from a group record at <a href="mailto:hello@tulpara.com">hello@tulpara.com</a>.</li>
         <li><strong>Game data:</strong> tables you joined, hand scores, penalties, reactions sent at the table, game history, statistics (games, wins, streaks) and badges.</li>
         <li><strong>Social data:</strong> friend requests and your friends list, the leagues/groups you belong to and your results in them. Your display name, username, statistics and badges are visible to other registered users for friend search; table and game results are visible to the players at that table.</li>
       </ul>
@@ -172,7 +174,7 @@
       <p>Because these providers' servers are outside Türkiye (and in some cases outside the EU), your data is transferred internationally. Transfers are made under the international transfer rules of the GDPR and KVKK Art. 9, relying on the safeguards in the providers' data processing terms (for the EU, the European Commission's standard contractual clauses). Contact us for more information about transfers.</p>
 
       <h2>8. Retention and account deletion</h2>
-      <p>Account data is kept while your account exists. You can delete your account in the app with the <strong>"Hesabı Kalıcı Olarak Sil"</strong> (Delete account permanently) link at the bottom of the home screen. This deletes your sign-in account (including your email); the name, username and photo (including the file) on your profile are removed and the profile is anonymised as "(Silinen Kullanıcı)" (deleted user). In records of past games you played with others, your name is changed to "(Silinen Kullanıcı)"; the scores remain because they are part of the other players' history. If you cannot access the app, email <a href="mailto:hello@tulpara.com?subject=101%20Tabela%20account%20deletion">hello@tulpara.com</a> from your account's email address to request deletion; requests are completed within 30 days.</p>
+      <p>Account data is kept while your account exists. You can delete your account in the app with the <strong>"Hesabı Kalıcı Olarak Sil"</strong> (Delete account permanently) link at the bottom of the home screen. This deletes your sign-in account (including your email); the name, username and photo (including the file) on your profile are removed and the profile is anonymised as "(Silinen Kullanıcı)" (deleted user). In records of past games you played with others, your name is changed to "(Silinen Kullanıcı)"; the scores remain because they are part of the other players' history. A name in group match records stays until the group is deleted or you ask for its removal. If you cannot access the app, email <a href="mailto:hello@tulpara.com?subject=101%20Tabela%20account%20deletion">hello@tulpara.com</a> from your account's email address to request deletion; requests are completed within 30 days.</p>
 
       <h2>9. Your rights</h2>
       <p>You have the right to access your personal data and information about its processing; to know its purposes and recipients (in Türkiye or abroad); to have it corrected, erased or destroyed and to have recipients notified of this; to restrict processing and to receive your data in a portable format (GDPR); to object to processing, including to a result against you arising solely from automated analysis; to withdraw consent where processing is based on consent; and to claim compensation for damage caused by unlawful processing.</p>
